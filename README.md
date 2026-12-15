@@ -1,49 +1,32 @@
-# Hi, I'm Gabriel Pádua 👋
+<h1>Hi, I'm Gabriel Pádua 👋</h1>
 
-**Software Engineer** at [Quansa](https://www.linkedin.com/company/70979691/), building full-stack features with **TypeScript, Node.js, React and AWS**.
-Outside work, I build and run my own data-driven products on a self-hosted stack, from code to deploy to monitoring.
+Software Engineer at **Quansa**, working across the stack with TypeScript, Node.js, React and AWS.
+On my own time I build products end to end, from computer vision and NLP to self-hosted data platforms, and I run the infrastructure behind them.
 
-📍 Brazil · 🎓 B.Sc. in Computer Science (UVV, 2025)
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,nodejs,react,angular,python,cs,dotnet,aws,docker,linux,postgres,supabase,redis,githubactions&perline=15" />
+  </a>
+</p>
 
-## 🚀 What I'm building
+## Selected work
 
-- **[CombustívelBR](https://combustivelbr.com.br)**: fuel price data website for Brazil, built on official ANP data. Built and operated solo, with automatic deploys (git push → self-hosted runner on my VPS → live).
-- **[Automated short-form video pipeline](https://github.com/gabriepadua/automated-video-pipeline)**: custom Node.js rendering API (Docker) orchestrated by systemd timers and n8n, with local LLM inference via Ollama.
+**🩺 FisioFacial: facial rehabilitation SaaS** · *prototype*
+Platform for physiotherapists to follow patients through facial rehabilitation, with an experimental module that counts exercise repetitions through the camera (MediaPipe), using thresholds set by the professional for each patient. The architecture keeps the commercial SaaS separate from the camera module, so the core product does not depend on the medical-device (SaMD) regulatory path.
+`TypeScript` `MediaPipe` `Computer Vision` `B2B2C SaaS`
 
-## 🛠️ Stack
+**🧠 Ethical compliance analysis with NLP** · *B.Sc. thesis*
+Decision-support system that reviews text against professional ethics guidelines and explains its feedback. Fine-tuned Transformer (BERTimbau) for classification, plus retrieval-augmented generation (RAG) to ground each explanation in the relevant guideline, integrated into a full-stack app.
+`Python` `BERTimbau` `RAG` `.NET` `Angular`
 
-**Languages**
+**🎬 [Automated short-form video pipeline](https://github.com/gabriepadua/automated-video-pipeline)** · *in production*
+Self-hosted pipeline that writes, renders and schedules videos daily: local LLM scripting (Ollama), a custom Node.js rendering API in Docker, a pre-publish safety gate and a daily monitoring job, orchestrated by systemd timers and n8n.
+`Node.js` `Docker` `Ollama` `systemd` `n8n`
 
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+**⛽ [CombustívelBR](https://combustivelbr.com.br) and other data products** · *in production*
+Data-driven websites built on public data, starting with fuel prices in Brazil from official ANP data. Self-hosted CI/CD (git push → runner on my VPS → live) and an SEO playbook aimed at both Google rankings and citations in AI answers.
+`Node.js` `JavaScript` `CI/CD` `SEO` `Hetzner`
 
-**Back-end & Front-end**
+## Connect
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-404d59?style=for-the-badge&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)
-
-**Cloud & Infra**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Hetzner](https://img.shields.io/badge/Hetzner-D50C2D?style=for-the-badge&logo=hetzner&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-**Data & AI**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-
-## 📫 Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-padua-almonfrey/)
+<a href="https://www.linkedin.com/in/gabriel-padua-almonfrey/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" /></a>
